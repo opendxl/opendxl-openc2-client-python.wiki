@@ -20,4 +20,9 @@ TODO
 
 ### OpenC2 DXL Python Client
 
-TODO
+The following steps walk through querying the services via the the [OpenC2 DXL Python Client](https://github.com/opendxl/opendxl-openc2-client-python).
+
+1. Make sure you have satisfied all of the [Prerequisites](https://github.com/opendxl/opendxl-client-python/wiki/Prerequisites).
+
+2.
+3.
