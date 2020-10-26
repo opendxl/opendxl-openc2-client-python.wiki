@@ -24,5 +24,24 @@ The following steps walk through querying the services via the the [OpenC2 DXL P
 
 1. Make sure you have satisfied all of the [Prerequisites](https://github.com/opendxl/opendxl-client-python/wiki/Prerequisites).
 
-2.
-3.
+2. Open a shell (or command prompt) and install the ``dxlopenc2client`` via ``pip``:
+   ```
+   pip install dxlopenc2client
+   ```
+
+3. Download the latest version of the [OpenC2 DXL distribution package](https://github.com/opendxl/opendxl-openc2-client-python/releases/download/0.1.0/dxlopenc2client-python-dist-0.1.0.zip) which contains the samples that will be executed.
+   ```
+   wget https://github.com/opendxl/opendxl-openc2-client-python/releases/download/0.1.0/dxlopenc2client-python-dist-0.1.0.zip
+   ```
+
+4. Extract the distribution:
+   ```
+   unzip dxlopenc2client-python-dist-0.1.0.zip
+   ```
+
+5. Change directory to the root of the distribution:
+   ```
+   cd dxlopenc2client-python-dist-0.1.0
+   ```
+
+6. Provision the client configuration files used to connect to the [PlugFest OpenDXL Broker](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md). The following demonstrates provisioning the configuration files via the command line. Alternatively, they can be provisioned via the OpenDXL Console (see this [Wiki Page](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md) more information).
