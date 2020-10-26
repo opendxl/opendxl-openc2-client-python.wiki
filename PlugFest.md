@@ -45,3 +45,36 @@ The following steps walk through querying the services via the the [OpenC2 DXL P
    ```
 
 6. Provision the client configuration files used to connect to the [PlugFest OpenDXL Broker](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md). The following demonstrates provisioning the configuration files via the command line. Alternatively, they can be provisioned via the OpenDXL Console (see this [Wiki Page](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md) more information).
+   ```
+   dxlclient provisionconfig sample 34.86.49.40 test-cn
+   ```
+   When prompted, enter `plug` for the user name, and `fest` for the password.
+
+7. Run one of the samples in the `sample` directory:
+   ```
+   python sample/basic/basic_maxmind.py
+   ```
+   The output should appear similar to the following:
+   ```
+   {
+       "results": {
+           "x-maxmind": {
+               "geolocation": {
+                   "city": "Boardman",
+                   "country_code": "US",
+                   "country_name": "United States",
+                   "ip": "52.34.87.30",
+                   "latitude": 45.8491,
+                   "longitude": -119.7143,
+                   "metro_code": 810,
+                   "region_code": "OR",
+                   "region_name": "Oregon",
+                   "time_zone": "America/Los_Angeles",
+                   "zip_code": "97818"
+               },
+               "host": "opendxl.com"
+           }
+       },
+       "status": 200
+   }
+   ```
