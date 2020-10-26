@@ -55,7 +55,7 @@ The following steps walk through querying the services via the the [OpenC2 DXL P
    python sample/basic/basic_maxmind.py
    ```
    The output should appear similar to the following:
-   ```
+   ```json
    {
        "results": {
            "x-maxmind": {
