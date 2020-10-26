@@ -34,34 +34,36 @@ The following sections walk through the steps necessary to query the services ov
           }
       }
       ```
-  * MaxMind (GeoLocation)
-    ```
-    {
-        "action": "query",
-        "target": {
-            "properties": ["geolocation"]
-        },
-        "actuator": {
-            "x-maxmind": {
-                "host": "opendxl.com"
-            }
-        }
-    }
-    ```
-  * OpenWeatherMap (Forecast)
-    ```
-    {
-        "action": "query",
-        "target": {
-            "properties": ["forecast"]
-        },
-        "actuator": {
-            "x-openweathermap": {
-                "zip": "97140"
-            }
-        }
-    }
-    ```
+  * MaxMind 
+    * GeoLocation
+      ```
+      {
+          "action": "query",
+          "target": {
+              "properties": ["geolocation"]
+          },
+          "actuator": {
+              "x-maxmind": {
+                  "host": "opendxl.com"
+              }
+          }
+      }
+      ```
+  * OpenWeatherMap
+    * Forecast
+      ```
+      {
+          "action": "query",
+          "target": {
+              "properties": ["forecast"]
+          },
+          "actuator": {
+              "x-openweathermap": {
+                  "zip": "97140"
+              }
+          }
+      }
+      ```
 
 ### OpenC2 DXL Python Client
 
