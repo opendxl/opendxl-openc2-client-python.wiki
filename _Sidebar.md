@@ -10,7 +10,3 @@
 **SDK Modules**
   
   * [Client](https://opendxl.github.io/opendxl-openc2-client-python/pydoc/dxlopenc2client.client.html)
-
-**Examples**
-
-  * TODO
