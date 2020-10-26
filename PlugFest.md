@@ -1,5 +1,11 @@
-For the PlugFest, three different services that support the OpenC2 language:
+For the PlugFest, three different DXL services supporting the OpenC2 language have been made available via the [PlugFest OpenDXL Broker](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md):
 
-* VirusTotal
-* MaxMind (GeoLocation)
-* OpenWeatherMap
+* **VirusTotal**
+  * Topic: `/openc2-virustotal/service/api`
+  * Description: Supports querying for file, URL, domain, and IP address reports.
+* **MaxMind (GeoLocation)**
+  * Topic: `/openc2-maxmind/service/api`
+  * Description: Supports querying for GeoLocation reports.
+* **OpenWeatherMap**
+  * Topic: `/openc2-openweathermap/service/api`
+  * Description: Supports querying for Weather forecasts.
