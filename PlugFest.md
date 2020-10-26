@@ -34,6 +34,20 @@ The following sections walk through the steps necessary to query the services ov
           }
       }
       ```
+    * URL Report
+      ```
+      {
+          "action": "query",
+          "target": {
+              "properties": ["url-report"]
+          },
+          "actuator": {
+              "x-virustotal": {
+                  "resource": "https://www.opendxl.com/forum/"
+              }
+          }
+      }
+      ```
   * MaxMind 
     * GeoLocation
       ```
