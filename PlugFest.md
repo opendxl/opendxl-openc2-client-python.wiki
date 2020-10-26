@@ -39,7 +39,7 @@ The following steps walk through querying the services via the the [OpenC2 DXL P
    unzip dxlopenc2client-python-dist-0.1.0.zip
    ```
 
-5. Change directory to the root of the distribution:
+5. Change to the root directory of the distribution:
    ```
    cd dxlopenc2client-python-dist-0.1.0
    ```
