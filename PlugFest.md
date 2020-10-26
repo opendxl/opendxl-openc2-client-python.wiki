@@ -9,3 +9,5 @@ For the PlugFest, three different DXL services supporting the OpenC2 language ha
 * **OpenWeatherMap**
   * Topic: `/openc2-openweathermap/service/api`
   * Description: Supports querying for Weather forecasts.
+
+## Querying Services
