@@ -11,3 +11,5 @@ For the PlugFest, three different DXL services supporting the OpenC2 language ha
   * Description: Supports querying for Weather forecasts.
 
 ## Querying Services
+
+The following sections walk through the steps necessary to query the services over the [PlugFest OpenDXL Broker](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md). The first section queries the services from the OpenDXL Console. The second sections demonstrates querying the services via the [OpenC2 DXL Python Client](https://github.com/opendxl/opendxl-openc2-client-python).
