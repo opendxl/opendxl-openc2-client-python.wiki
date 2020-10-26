@@ -19,6 +19,21 @@ The following sections walk through the steps necessary to query the services ov
 ### OpenDXL Console
 
 * Example Payloads
+  * VirusTotal
+    * File Report
+      ```
+      {
+          "action": "query",
+          "target": {
+              "properties": ["file-report"]
+          },
+          "actuator": {
+              "x-virustotal": {
+                  "resource": "7657fcb7d772448a6d8504e4b20168b8"
+              }
+          }
+      }
+      ```
   * MaxMind (GeoLocation)
     ```
     {
