@@ -20,7 +20,7 @@ The following sections walk through the steps necessary to query the services ov
 
 This section walks through the steps to interactively perform an OpenC2 query over OpenDXL via the OpenDXL console.
 
-1. Login to the PlugFest OpenDXL Console:
+1. Login to the [PlugFest OpenDXL Console](https://34.86.49.40:8443):
    ```
    https://34.86.49.40:8443
    ```
@@ -29,6 +29,14 @@ This section walks through the steps to interactively perform an OpenC2 query ov
    username: plug
    password: fest
    ``` 
+
+   > Due to using test certificates, most browsers will display a warning when attempting to connect to the 
+   > OpenDXL Console. If the browser provides the option to proceed, you can click the appropriate button 
+   > to continue to the console.
+   >
+   > Recent versions of Chrome do not allow you to proceed by simply clicking an accept button. For Chrome, you must
+   > click into a blank area of the warning page and type, `thisisunsafe`. This is a very strange process,
+   > but it does indeed work.
 3. Once logged in, select the `Fabric Monitor` page (top left tool icon), should be the default page.
 4. In the `Send Message` pane, switch the `type` of message to `Request` (via the `type` pull-down control).
 5. Find one of the **Example Payloads** listed below to test with.
