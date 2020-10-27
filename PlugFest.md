@@ -14,11 +14,31 @@ For the PlugFest, three different DXL services supporting the OpenC2 language ha
 
 ## Querying Services
 
-The following sections walk through the steps necessary to query the services over the [PlugFest OpenDXL Broker](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md). The first section queries the services directly from the OpenDXL Console. The second sections demonstrates querying the services via the [OpenC2 DXL Python Client](https://github.com/opendxl/opendxl-openc2-client-python).
+The following sections walk through the steps necessary to query the services over the [PlugFest OpenDXL Broker](https://github.com/oasis-tcs/openc2-usecases/blob/master/SBOM-PoC/OpenDXLBroker.md). The first section queries the services directly from the OpenDXL Console. The second section demonstrates querying the services via the [OpenC2 DXL Python Client](https://github.com/opendxl/opendxl-openc2-client-python).
 
 ### OpenDXL Console
 
-* Example Payloads
+This section walks through the steps to interactively perform an OpenC2 query over OpenDXL via the OpenDXL console.
+
+1. Login to the PlugFest OpenDXL Console:
+   ```
+   https://34.86.49.40:8443
+   ```
+2. When prompted, provide the following credentials:
+   ```
+   username: plug
+   password: fest
+   ``` 
+3. Once logged in, select the `Fabric Monitor` page (top left tool icon), should be the default page.
+4. In the `Send Message` pane, switch the `type` of message to `Request` (via the `type` pull-down control).
+5. Find one of the **Example Payloads** listed below to test with.
+6. Copy the **Request Topic** from the example payload below into the `Topic` text field in the `Send Message` pane.
+7. Copy the **Payload** (OpenC2 formatted JSON) portion from the example below into the `Payload` text area of the `Send Message` pane. 
+8. Click the `Send Message` button in the `Send Message` pane.
+9. The response to the query should be displayed as a new row in the `Received Messages` pane.
+10. Double-click on the new row to see the details of the received response. The details include the response payload which is OpenC2 formatted JSON. 
+
+* **Example Payloads**
 
   * **VirusTotal**
 
