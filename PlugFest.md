@@ -63,7 +63,23 @@ The following sections walk through the steps necessary to query the services ov
           },
           "actuator": {
               "x-virustotal": {
-                  "resource": "opendxl.com"
+                  "domain": "opendxl.com"
+              }
+          }
+      }
+      ```
+
+    * IP Address Report (Request Topic: `/openc2-virustotal/service/api`)
+
+      ```
+      {
+          "action": "query",
+          "target": {
+              "properties": ["ip-address-report"]
+          },
+          "actuator": {
+              "x-virustotal": {
+                  "ip": "34.223.189.43"
               }
           }
       }
