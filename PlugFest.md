@@ -52,6 +52,23 @@ The following sections walk through the steps necessary to query the services ov
           }
       }
       ```
+
+    * Domain Report (Request Topic: `/openc2-virustotal/service/api`)
+
+      ```
+      {
+          "action": "query",
+          "target": {
+              "properties": ["domain-report"]
+          },
+          "actuator": {
+              "x-virustotal": {
+                  "resource": "opendxl.com"
+              }
+          }
+      }
+      ```
+
   * **MaxMind** 
  
     * GeoLocation (Request Topic: `/openc2-maxmind/service/api`)
