@@ -19,8 +19,11 @@ The following sections walk through the steps necessary to query the services ov
 ### OpenDXL Console
 
 * Example Payloads
-  * VirusTotal
-    * File Report
+
+  * **VirusTotal**
+
+    * File Report (Request Topic: `/openc2-virustotal/service/api`)
+
       ```
       {
           "action": "query",
@@ -34,7 +37,8 @@ The following sections walk through the steps necessary to query the services ov
           }
       }
       ```
-    * URL Report
+    * URL Report (Request Topic: `/openc2-virustotal/service/api`)
+
       ```
       {
           "action": "query",
@@ -48,8 +52,10 @@ The following sections walk through the steps necessary to query the services ov
           }
       }
       ```
-  * MaxMind 
-    * GeoLocation
+  * **MaxMind** 
+ 
+    * GeoLocation (Request Topic: `/openc2-maxmind/service/api`)
+
       ```
       {
           "action": "query",
@@ -63,8 +69,10 @@ The following sections walk through the steps necessary to query the services ov
           }
       }
       ```
-  * OpenWeatherMap
-    * Forecast
+  * **OpenWeatherMap** 
+
+    * Forecast (Request Topic: `/openc2-openweathermap/service/api`)
+
       ```
       {
           "action": "query",
